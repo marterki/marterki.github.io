@@ -1,2 +1,6 @@
+# START nuxt-robots (indexable)
 User-agent: *
-Disallow:
+Disallow: 
+
+Sitemap: http://localhost/sitemap.xml
+# END nuxt-robots
